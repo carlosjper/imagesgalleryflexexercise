@@ -29,3 +29,5 @@ Ejercicio práctico de maquetación web enfocado en el uso de **Flexbox** para c
 * Cumplimiento estricto del comportamiento responsive en los 3 formatos solicitados.
 * Correcto despliegue y funcionamiento de la web en GitHub Pages.
 
+<img width="1346" height="578" alt="capturaPantallaPc" src="https://github.com/user-attachments/assets/56242a46-c201-4bc2-b0a6-5569a2467e14" />
+
